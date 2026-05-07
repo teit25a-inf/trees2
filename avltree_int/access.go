@@ -7,7 +7,6 @@ func (e *Element) InsertValue(value int) {
 	// Bestimmen Sie anschließend die Balance des Baums und führen Sie
 	// gegebenenfalls Rotationen durch, um die Balance zu gewährleisten.
 
-	// begin:solution
 	if e.IsEmpty() {
 		e.SetValue(value)
 		return
@@ -36,6 +35,4 @@ func (e *Element) InsertValue(value int) {
 		}
 		return
 	}
-
-	// end:solution
 }
