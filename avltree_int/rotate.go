@@ -18,13 +18,8 @@ func RotateRight(el *Element) *Element {
 	//          / \
 	//         e   c
 
-	a := el
-	b := a.Left()
-	e := b.Right()
-
-	a.SetLeft(e)
-	b.SetRight(a)
-	return b
+	// TODO
+	return el
 }
 
 // RotateLeft führt eine einfache Linksrotation um el durch.
@@ -45,13 +40,8 @@ func RotateLeft(el *Element) *Element {
 	//      / \
 	//     b   d
 
-	a := el
-	c := a.Right()
-	d := c.Left()
-
-	a.SetRight(d)
-	c.SetLeft(a)
-	return c
+	// TODO
+	return el
 }
 
 // RotateLeftRight führt eine doppelte Rotation (Links-Rechts) um el durch.
@@ -61,8 +51,8 @@ func RotateLeftRight(el *Element) *Element {
 	// Eine Links-Rechts-Rotation besteht aus einer Linksrotation am linken Kind,
 	// gefolgt von einer Rechtsrotation am aktuellen Element.
 
-	el.SetLeft(RotateLeft(el.Left()))
-	return RotateRight(el)
+	// TODO
+	return el
 }
 
 // RotateRightLeft führt eine doppelte Rotation (Rechts-Links) um el durch.
@@ -72,6 +62,6 @@ func RotateRightLeft(el *Element) *Element {
 	// Eine Rechts-Links-Rotation besteht aus einer Rechtsrotation am rechten Kind,
 	// gefolgt von einer Linksrotation am aktuellen Element.
 
-	el.SetRight(RotateRight(el.Right()))
-	return RotateLeft(el)
+	// TODO
+	return el
 }

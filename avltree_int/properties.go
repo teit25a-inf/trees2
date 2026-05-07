@@ -7,9 +7,6 @@ func BalanceFactor(e *Element) int {
 	// Ein positiver Wert bedeutet, dass der rechte Teilbaum höher ist.
 	// Beachten Sie auch leere Elemente und Blätter.
 
-	if e.IsEmpty() {
-		return 0
-	}
-
-	return e.Right().Height() - e.Left().Height()
+	// TODO
+	return 0
 }
