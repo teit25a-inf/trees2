@@ -1,4 +1,4 @@
-package bintree_int
+package binsearchtree_int
 
 import "trees/bintree_int"
 
@@ -35,4 +35,14 @@ func (e *Element) Left() *Element {
 // Right gibt das rechte Kind des Elements zurück.
 func (e *Element) Right() *Element {
 	return &Element{Element: e.Element.Right()}
+}
+
+// SetLeft setzt das linke Kind des Elements auf ein neues Element.
+func (e *Element) SetLeft(left *Element) {
+	e.Element.SetLeft(left.Element)
+}
+
+// SetRight setzt das rechte Kind des Elements auf ein neues Element.
+func (e *Element) SetRight(right *Element) {
+	e.Element.SetRight(right.Element)
 }

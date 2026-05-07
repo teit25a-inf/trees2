@@ -95,3 +95,23 @@ func (e *Element) InsertValueAt(path string, value int) error {
 	}
 	// end:solution
 }
+
+// SetLeft setzt das linke Kind des Elements auf das gegebene Element.
+func (e *Element) SetLeft(left *Element) {
+	// Hinweis:
+	// Setzen Sie das linke Kind des Elements auf das gegebene Element.
+
+	// begin:solution
+	e.left = left
+	// end:solution
+}
+
+// SetRight setzt das rechte Kind des Elements auf das gegebene Element.
+func (e *Element) SetRight(right *Element) {
+	// Hinweis:
+	// Setzen Sie das rechte Kind des Elements auf das gegebene Element.
+
+	// begin:solution
+	e.right = right
+	// end:solution
+}

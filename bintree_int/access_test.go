@@ -101,3 +101,25 @@ func TestElement_InsertValue(t *testing.T) {
 		t.Errorf("Expected InsertValue to fail for path 'LRL'.")
 	}
 }
+
+func TestElement_SetLeft(t *testing.T) {
+	root := New(100)
+	root.SetLeft(New(50))
+
+	if root.left == nil {
+		t.Errorf("Expected left child to be non-nil after SetLeft.")
+	} else if root.left.value != 50 {
+		t.Errorf("Expected left child value to be %d, got %d", 50, root.left.value)
+	}
+}
+
+func TestElement_SetRight(t *testing.T) {
+	root := New(100)
+	root.SetRight(New(150))
+
+	if root.right == nil {
+		t.Errorf("Expected right child to be non-nil after SetRight.")
+	} else if root.right.value != 150 {
+		t.Errorf("Expected right child value to be %d, got %d", 150, root.right.value)
+	}
+}
